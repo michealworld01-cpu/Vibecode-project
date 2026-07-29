@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>
+FitTrack | Progress
+</title>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="css/global.css">
+
+<link rel="stylesheet" href="css/progress.css">
+
+
+<script src="https://kit.fontawesome.com/6d2ea823d0.js" crossorigin="anonymous"></script>
+
+
+</head>
+
+
+<body>
+
+
+<div class="background-glow glow1"></div>
+
+<div class="background-glow glow2"></div>
+
+
+
+
+
+<header>
+
+<nav class="navbar">
+
+
+<div class="logo">
+
+<i class="fa-solid fa-dumbbell"></i>
+
+<h2>
+FitTrack
+</h2>
+
+</div>
+
+
+
+
+<ul class="nav-links">
+
+
+<li>
+
+<a href="index.html">
+Home
+</a>
+
+</li>
+
+
+<li>
+
+<a href="workout.html">
+Workout
+</a>
+
+</li>
+
+
+<li>
+
+<a class="active" href="progress.html">
+Progress
+</a>
+
+</li>
+
+
+<li>
+
+<a href="login.html">
+Login
+</a>
+
+</li>
+
+
+</ul>
+
+
+
+<div class="menu-btn">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
+
+
+</nav>
+
+</header>
+
+
+
+
+
+<main class="progress-page">
+
+
+
+
+
+<section class="progress-header">
+
+
+<span class="tag">
+
+<i class="fa-solid fa-chart-line"></i>
+
+Your Fitness Analytics
+
+</span>
+
+
+
+<h1>
+
+Track Your Evolution
+
+</h1>
+
+
+
+<p>
+
+Your workouts tell a story.
+Monitor consistency, strength,
+and body transformation.
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<section class="stats-grid">
+
+
+
+<div class="stat-card">
+
+
+<i class="fa-solid fa-fire"></i>
+
+
+<div>
+
+<h3>
+Current Streak
+</h3>
+
+
+<p id="streakCount">
+
+0 Days
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="stat-card">
+
+
+<i class="fa-solid fa-dumbbell"></i>
+
+
+<div>
+
+<h3>
+Total Workouts
+</h3>
+
+
+<p id="workoutCount">
+
+0
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="stat-card">
+
+
+<i class="fa-solid fa-weight-scale"></i>
+
+
+<div>
+
+<h3>
+Weight Change
+</h3>
+
+
+<p id="weightChange">
+
+0 lbs
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="stat-card">
+
+
+<i class="fa-solid fa-fire-flame-curved"></i>
+
+
+<div>
+
+<h3>
+Calories Burned
+</h3>
+
+
+<p id="totalCalories">
+
+0 kcal
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<section class="charts-section">
+
+
+
+
+
+<div class="chart-card">
+
+
+<div class="card-title">
+
+
+<h2>
+Weight Progress
+</h2>
+
+
+<i class="fa-solid fa-weight-scale"></i>
+
+
+</div>
+
+
+
+<canvas id="weightChart"></canvas>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="chart-card">
+
+
+<div class="card-title">
+
+
+<h2>
+Workout Volume
+</h2>
+
+
+<i class="fa-solid fa-chart-simple"></i>
+
+
+</div>
+
+
+
+<canvas id="volumeChart"></canvas>
+
+
+</div>
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<section class="history-section">
+
+
+<div class="section-title">
+
+
+<h2>
+
+Recent Workouts
+
+</h2>
+
+
+</div>
+
+
+
+
+
+<div id="workoutHistory" class="history-list">
+
+
+
+<div class="empty-state">
+
+
+<i class="fa-solid fa-calendar-xmark"></i>
+
+
+<h3>
+No workouts yet
+</h3>
+
+
+<p>
+Complete a workout to see your progress here.
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+</main>
+
+
+
+
+
+
+
+
+<footer>
+
+
+<p>
+
+© 2026 FitTrack
+
+</p>
+
+
+</footer>
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+<script src="js/supabase.js"></script>
+
+
+<script src="js/progress.js"></script>
+
+
+
+</body>
+
+</html>
+
